@@ -51,10 +51,9 @@ Contact: <a href="mailto:avestaalam@gmail.com">avestaalam@gmail.com</a>
 
 <h3>2.1 Account</h3>
 <p>
-An account is required to use Steady. You can create one with an email address and password, or
-with Sign in with Apple. If you use Sign in with Apple and choose to hide your email, we only ever
-receive Apple's relay address. Passwords are hashed by our authentication provider — we never see
-or store the password itself.
+An account is required to use Steady, and it is created with Sign in with Apple. We receive an
+identifier from Apple and your email address; if you choose to hide your email, we only ever
+receive Apple's relay address. Steady has no password of its own.
 </p>
 
 <h3>2.2 Profile</h3>
@@ -157,13 +156,6 @@ profile pictures are in a public bucket, since they are shown throughout the app
 of the providers below involve processing outside it:
 </p>
 <ul>
-  <li><strong>Brevo</strong> (the French company Sendinblue SAS) stores email in the EU — France,
-      Belgium and Germany — but its group companies in the United States, India and Canada can
-      access it for support and maintenance, under Standard Contractual Clauses and, for the US,
-      the EU&ndash;US Data Privacy Framework.</li>
-  <li><strong>hCaptcha</strong> (Intuition Machines, Inc., a US company) processes anti-abuse
-      signals in the United States, under Standard Contractual Clauses and its EU&ndash;US Data
-      Privacy Framework certification.</li>
   <li><strong>Apple</strong> operates push notifications and Sign in with Apple internationally,
       under the terms of the Apple Developer Program Licence Agreement.</li>
   <li><strong>GitHub</strong> (GitHub, Inc., a US company) hosts these web pages and logs the IP
@@ -183,9 +175,7 @@ service providers that make the app work:
   <tr><th>Provider</th><th>What it receives</th><th>Why</th></tr>
   <tr><td>Supabase</td><td>Everything in section 2 except Apple Health data</td><td>Database, login, file storage</td></tr>
   <tr><td>Apple (APNs)</td><td>Device token and notification text</td><td>Delivering push notifications</td></tr>
-  <tr><td>Apple (Sign in with Apple)</td><td>Your Apple sign-in, if you use it</td><td>Authentication</td></tr>
-  <tr><td>Brevo</td><td>Your email address</td><td>Sending confirmation and password-reset emails</td></tr>
-  <tr><td>hCaptcha</td><td>Anti-abuse signals during sign-up</td><td>Blocking automated account creation</td></tr>
+  <tr><td>Apple (Sign in with Apple)</td><td>Your Apple sign-in</td><td>Authentication</td></tr>
   <tr><td>GitHub</td><td>IP address when you visit these web pages</td><td>Hosting the pages</td></tr>
   <tr><td>Google (Gmail)</td><td>Your email address and what you write to us</td><td>Support requests, reports and privacy requests</td></tr>
 </table>
@@ -215,7 +205,7 @@ window.
 
 <h2>8. Deleting your account</h2>
 <p>
-In the app: <strong>Settings → Account → Hard Reset — Delete Account</strong>. This deletes the
+In the app: <strong>Settings → Profile &amp; Account → Hard Reset — Delete Account</strong>. This deletes the
 account itself and everything tied to it, on the device and on the server. No email to us is
 required. You can also write to the address in section 1 and we will action it.
 </p>
@@ -250,7 +240,7 @@ you believe a child has created an account, contact us and we will remove it.
 Traffic is encrypted in transit with TLS. Session tokens are held in the iOS Keychain, and app files
 use iOS complete file protection, meaning they are unreadable while the device is locked.
 Server-side, every table enforces row-level security so one account cannot read another's data. No
-system is perfectly secure, but we do not store payment details and we never see your password.
+system is perfectly secure, but we do not store payment details or passwords.
 </p>
 
 <h2>12. Changes to this policy</h2>

@@ -73,6 +73,8 @@ database.
 <p>
 Workout sessions (exercises, sets, weights, duration), saved routines, and focus sessions and
 categories. This syncs to your account so it survives reinstalling the app or moving to a new phone.
+Focus sessions include any goal you wrote, whether you met it, and when you left the app during the
+session.
 </p>
 
 <h3>2.4 Social content</h3>
@@ -80,6 +82,16 @@ categories. This syncs to your account so it survives reinstalling the app or mo
 Posts you choose to share (captions, photos, workout and focus summaries), comments, reactions,
 who you follow and who follows you, groups you join, and messages you send in a group. Users you
 block, and reports you file.
+</p>
+<p>
+In a group, the others can also see a daily check-in (whether you trained or focused) and, while you
+train, the routine name, the number of sets done and the start time. Sharing can be switched off under
+Settings → Social.
+</p>
+<p>
+<strong>Records we keep alongside your account:</strong> which documents and consents you accepted
+and when; if we remove something of yours, the decision, a short excerpt and any appeal you make; and
+short lived counters that limit how often an account can search, upload or post.
 </p>
 
 <h3>2.5 Approximate location (optional)</h3>
@@ -94,7 +106,7 @@ calculation. Decline the permission and everything else works unchanged.
 <h3>2.6 Notifications</h3>
 <p>
 If you enable push notifications, we store an Apple-issued device token so we can send you alerts
-about follows, comments and reactions. It identifies the device installation, not you personally,
+about follows, comments, reactions, group messages and finished sessions in your groups. It identifies the device installation, not you personally,
 and is deleted when you sign out or disable notifications.
 </p>
 
@@ -110,7 +122,7 @@ for advertising, marketing or use-based data mining, and does not sell it to any
 
 <h3>2.8 When you last opened the app</h3>
 <p>
-A single timestamp on your profile, updated at most once an hour while you have Steady open. It
+A single timestamp on your profile, updated at most every 15 minutes while you have Steady open. It
 tells us how many people are using the app; it is not visible to anyone else, and there is no
 "last online" anywhere in Steady. We do not record what you looked at, how long you stayed, or
 which screens you visited — only that the app was open. It is deleted with the rest of your
@@ -130,7 +142,8 @@ account.
 <h2>3. Who can see what</h2>
 <table>
   <tr><th>Data</th><th>Who can see it</th></tr>
-  <tr><td>Name, handle, bio, profile photo, follower / post counts</td><td>Any signed-in Steady user</td></tr>
+  <tr><td>Name, handle, bio, follower / post counts</td><td>Any signed-in Steady user</td></tr>
+  <tr><td>Profile photo</td><td>Any signed-in Steady user, and anyone who has the photo's web link</td></tr>
   <tr><td>Posts, captions, photos, focus shares</td><td>People who follow you (and group members, for workouts shared to a group)</td></tr>
   <tr><td>Comments and reactions</td><td>Anyone who can see the post</td></tr>
   <tr><td>Group messages and daily check-ins</td><td>Members of that group only</td></tr>
@@ -182,7 +195,12 @@ service providers that make the app work:
 
 <h2>6. Legal basis for processing (GDPR)</h2>
 <ul>
-  <li><strong>Performance of a contract</strong> — running your account and syncing your training data.</li>
+  <li><strong>Performance of a contract</strong> — running your account and its social features.</li>
+  <li><strong>Explicit consent</strong> — your training data (workouts, routines and focus
+      sessions). It may reveal information about your health, which the GDPR treats as a special
+      category (Article 9). You are asked in a separate tick box, and you can withdraw by deleting
+      your account.</li>
+  <li><strong>Legal obligation</strong> — records of what you accepted and of moderation decisions.</li>
   <li><strong>Consent</strong> — approximate location, push notifications, and writing workouts to
       Apple Health. Each is optional and can be withdrawn in iOS Settings at any time.</li>
   <li><strong>Legitimate interests</strong> — keeping the service secure and free of abuse
@@ -191,9 +209,11 @@ service providers that make the app work:
 
 <h2>7. How long we keep it</h2>
 <p>
-Your data is kept while your account exists. Deleting your account removes your profile, posts,
+Your data is kept while your account exists. An account that has not been used for 3 years is
+deleted. We try to warn you by notification at least 30 days before; if notifications are off, no
+warning can reach you. Opening the app resets the 3 years. Deleting your account removes your profile, posts,
 comments, reactions, follows, group memberships, training data, uploaded photos and the reports you
-filed. Deletion is immediate and cannot be undone.
+filed, and records of decisions about your content. Deletion is immediate and cannot be undone.
 </p>
 <p>
 Two things intentionally outlive an individual record. Reports made <em>about</em> an account are
@@ -224,14 +244,15 @@ write access to Apple Health, use iOS Settings → Health → Data Access &amp; 
 <p>
 Under the GDPR you have the right to access, correct, export, delete or restrict processing of your
 data, and to object to it. Most of these you can exercise directly in the app — Settings lets you
-edit your profile, export your workout and focus data, and delete your account outright. For
+edit your profile, export your profile, posts, comments, workout and focus data, and delete your account
+outright. You can withdraw a consent at any time. For
 anything else, email the address in section 1; we will respond within 30 days. You also have the
 right to complain to your national data protection authority.
 </p>
 
 <h2>10. Children</h2>
 <p>
-Steady is not intended for children under 13, and we do not knowingly collect data from them. If
+Steady is not intended for anyone under 16, and we do not knowingly collect data from them. If
 you believe a child has created an account, contact us and we will remove it.
 </p>
 
@@ -246,8 +267,7 @@ system is perfectly secure, but we do not store payment details or passwords.
 <h2>12. Changes to this policy</h2>
 <p>
 If this policy changes materially we will update the date at the top and, where the change is
-significant, notify you in the app. Continuing to use Steady after a change means you accept the
-updated policy.
+significant, ask you in the app to review it before you continue.
 </p>
 
 <hr style="margin-top:48px;border:none;border-top:1px solid #eee">
